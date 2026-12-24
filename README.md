@@ -2,11 +2,11 @@
 
 <a href="#profile-artwork"><img src="assets/hero.svg" width="100%" alt="Manivelkumar S | Java backend and full-stack developer"/></a>
 
-<a href="https://portfolio-websitr-wine.vercel.app"><img src="assets/contact-portfolio.svg" width="45%" alt="PORTFOLIO — Explore my work"/></a>
-<a href="https://github.com/manivelk036-boop/portfolio.websitr/blob/main/resume.pdf"><img src="assets/contact-resume.svg" width="45%" alt="RESUME — View my resume PDF"/></a>
+<a href="https://portfolio-websitr-wine.vercel.app"><img src="assets/contact-portfolio.svg" width="34%" alt="PORTFOLIO — Explore my work"/></a>
+<a href="https://portfolio-websitr-wine.vercel.app/resume.pdf"><img src="assets/contact-resume.svg" width="34%" alt="RESUME — View my resume PDF"/></a>
 <br/>
-<a href="https://www.linkedin.com/in/manivelkumar-s-143a89324/"><img src="assets/contact-linkedin.svg" width="45%" alt="LINKEDIN — Let's connect"/></a>
-<a href="mailto:manivelk036@gmail.com"><img src="assets/contact-email.svg" width="45%" alt="EMAIL — Get in touch"/></a>
+<a href="https://www.linkedin.com/in/manivelkumar-s-143a89324/"><img src="assets/contact-linkedin.svg" width="34%" alt="LINKEDIN — Let's connect"/></a>
+<a href="mailto:manivelk036@gmail.com"><img src="assets/contact-email.svg" width="34%" alt="EMAIL — Get in touch"/></a>
 
 </div>
 
@@ -66,11 +66,11 @@
 
 <div align="center">
 
-<a href="https://portfolio-websitr-wine.vercel.app"><img src="assets/contact-portfolio.svg" width="45%" alt="PORTFOLIO — Explore my work"/></a>
-<a href="https://github.com/manivelk036-boop/portfolio.websitr/blob/main/resume.pdf"><img src="assets/contact-resume.svg" width="45%" alt="RESUME — View my resume PDF"/></a>
+<a href="https://portfolio-websitr-wine.vercel.app"><img src="assets/contact-portfolio.svg" width="34%" alt="PORTFOLIO — Explore my work"/></a>
+<a href="https://portfolio-websitr-wine.vercel.app/resume.pdf"><img src="assets/contact-resume.svg" width="34%" alt="RESUME — View my resume PDF"/></a>
 <br/>
-<a href="https://www.linkedin.com/in/manivelkumar-s-143a89324/"><img src="assets/contact-linkedin.svg" width="45%" alt="LINKEDIN — Let's connect"/></a>
-<a href="mailto:manivelk036@gmail.com"><img src="assets/contact-email.svg" width="45%" alt="EMAIL — Get in touch"/></a>
+<a href="https://www.linkedin.com/in/manivelkumar-s-143a89324/"><img src="assets/contact-linkedin.svg" width="34%" alt="LINKEDIN — Let's connect"/></a>
+<a href="mailto:manivelk036@gmail.com"><img src="assets/contact-email.svg" width="34%" alt="EMAIL — Get in touch"/></a>
 
 [GitHub](https://github.com/manivelk036-boop)
 
