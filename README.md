@@ -8,13 +8,15 @@
 <a href="https://www.linkedin.com/in/manivelkumar-s-143a89324/"><img src="assets/contact-linkedin.svg" width="45%" alt="LINKEDIN — Let's connect"/></a>
 <a href="mailto:manivelk036@gmail.com"><img src="assets/contact-email.svg" width="45%" alt="EMAIL — Get in touch"/></a>
 
+**[Player Profile](#player-profile) · [Project Quests](#project-quests) · [Skill Tree](#skill-tree) · [Achievements](#achievements-unlocked) · [Contribution Map](#contribution-map)**
+
 </div>
 
-## About me
+## Player Profile
 
 <img src="assets/about-me.svg" width="100%" alt="I’m a Computer Science and Engineering student at J.J. College of Engineering and Technology, graduating in 2028 (CGPA: 8.56/10). I enjoy building software that solves practical problems, especially backend systems, Java services, and reliable full-stack applications. I’m currently strengthening Java, Spring Boot, data structures, and cloud engineering. Open to backend and software development internships."/>
 
-## Selected work
+## Project Quests
 
 <a href="https://github.com/manivelk036-boop/last-bundle-aws-winter-hacks-2026"><img src="assets/last-bundle.svg" width="100%" alt="Last Bundle — Recover missed volunteer pickups. Verify each handoff, protect location privacy and track delivery outcomes. Live frontend • local AWS backend"/></a>
 
@@ -44,15 +46,15 @@
 
 **[Source code](https://github.com/manivelk036-boop/CodeNova-Flashcard-App)** · <sub>Workflow illustration • flashcard learning app</sub>
 
-## How I build
+## Skill Tree
 
 <img src="assets/toolkit.svg" width="100%" alt="Animated React to REST API to Spring Boot to MySQL architecture; Java, Git, Python, AWS, Docker, JavaScript"/>
 
-## Achievements
+## Achievements Unlocked
 
 <img src="assets/milestones.svg" width="100%" alt="First prize AI hackathon, first prize paper presentation, second prize technical quiz, special UI/UX prize, B.E. CSE 2028"/>
 
-## GitHub activity
+## Contribution Map
 
 <img src="assets/activity.svg" width="100%" alt="Public GitHub activity snapshot"/>
 
@@ -60,7 +62,7 @@
 
 <a href="https://github.com/manivelk036-boop?tab=repositories">Explore all repositories</a> · <a href="https://github.com/manivelk036-boop">View live contribution history</a>
 
-## Get in touch
+## Connect With Player
 
 <img src="assets/footer.svg" width="100%" alt="Let us build something useful"/>
 
@@ -76,4 +78,4 @@
 
 </div>
 
-<sub>Project screenshots are real captures where marked; diagrams are illustrative, not evidence of a live deployment. All artwork is self-contained SVG.</sub>
+<sub>RPG-themed portfolio; scores and milestones are based on the listed portfolio and public GitHub snapshot, not a game ranking. Project screenshots are real captures where marked; diagrams are illustrative, not evidence of a live deployment. All artwork is self-contained SVG.</sub>
