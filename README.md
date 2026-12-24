@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Manivelkumar S | Java backend and full-stack developer"/>
+<a href="#profile-artwork"><img src="assets/hero.svg" width="100%" alt="Manivelkumar S | Java backend and full-stack developer"/></a>
 
 <a href="https://portfolio-websitr-wine.vercel.app"><img src="assets/contact-portfolio.svg" width="45%" alt="PORTFOLIO — Explore my work"/></a>
 <a href="https://github.com/manivelk036-boop/portfolio.websitr/blob/main/resume.pdf"><img src="assets/contact-resume.svg" width="45%" alt="RESUME — View my resume PDF"/></a>
@@ -12,7 +12,7 @@
 
 ## About me
 
-<img src="assets/about-me.svg" width="100%" alt="I’m a Computer Science and Engineering student at J.J. College of Engineering and Technology, graduating in 2028 (CGPA: 8.56/10). I enjoy building software that solves practical problems, especially backend systems, Java services, and reliable full-stack applications. I’m currently strengthening Java, Spring Boot, data structures, and cloud engineering. Open to backend and software development internships."/>
+<a href="#profile-artwork"><img src="assets/about-me.svg" width="100%" alt="I’m a Computer Science and Engineering student at J.J. College of Engineering and Technology, graduating in 2028 (CGPA: 8.56/10). I enjoy building software that solves practical problems, especially backend systems, Java services, and reliable full-stack applications. I’m currently strengthening Java, Spring Boot, data structures, and cloud engineering. Open to backend and software development internships."/></a>
 
 ## Selected work
 
@@ -46,23 +46,23 @@
 
 ## How I build
 
-<img src="assets/toolkit.svg" width="100%" alt="Animated React to REST API to Spring Boot to MySQL architecture; Java, Git, Python, AWS, Docker, JavaScript"/>
+<a href="#profile-artwork"><img src="assets/toolkit.svg" width="100%" alt="Animated React to REST API to Spring Boot to MySQL architecture; Java, Git, Python, AWS, Docker, JavaScript"/></a>
 
 ## Achievements
 
-<img src="assets/milestones.svg" width="100%" alt="First prize AI hackathon, first prize paper presentation, second prize technical quiz, special UI/UX prize, B.E. CSE 2028"/>
+<a href="#profile-artwork"><img src="assets/milestones.svg" width="100%" alt="First prize AI hackathon, first prize paper presentation, second prize technical quiz, special UI/UX prize, B.E. CSE 2028"/></a>
 
 ## GitHub activity
 
-<img src="assets/activity.svg" width="100%" alt="Public GitHub activity snapshot"/>
+<a href="#profile-artwork"><img src="assets/activity.svg" width="100%" alt="Public GitHub activity snapshot"/></a>
 
-<img src="assets/contributions.svg" width="100%" alt="Animated contribution calendar with real GitHub public data"/>
+<a href="#profile-artwork"><img src="assets/contributions.svg" width="100%" alt="Animated contribution calendar with real GitHub public data"/></a>
 
 <a href="https://github.com/manivelk036-boop?tab=repositories">Explore all repositories</a> · <a href="https://github.com/manivelk036-boop">View live contribution history</a>
 
 ## Get in touch
 
-<img src="assets/footer.svg" width="100%" alt="Let us build something useful"/>
+<a href="#profile-artwork"><img src="assets/footer.svg" width="100%" alt="Let us build something useful"/></a>
 
 <div align="center">
 
