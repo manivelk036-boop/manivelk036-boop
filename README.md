@@ -16,33 +16,33 @@
 
 ## Selected work
 
-<a href="https://github.com/manivelk036-boop/last-bundle-aws-winter-hacks-2026"><img src="assets/last-bundle.svg" width="100%" alt="Last Bundle — Recover missed volunteer pickups. Verify each handoff, protect location privacy and track delivery outcomes. Live frontend • local AWS backend"/></a>
+<a href="https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/project-preview/last-bundle"><img src="assets/last-bundle.svg" width="100%" alt="Last Bundle — Actual demo workspace screenshot; frontend live, local AWS backend tested. Click for screenshot, then click screenshot to open live app."/></a>
 
-**[Source code](https://github.com/manivelk036-boop/last-bundle-aws-winter-hacks-2026)** · **[Live frontend](https://manivelk036-boop.github.io/last-bundle-aws-winter-hacks-2026/)** · <sub>Live frontend • local AWS backend</sub>
+<sub>Actual demo workspace screenshot; frontend live, local AWS backend tested. [View screenshot](https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/project-preview/last-bundle) → tap screenshot to open the live app.</sub>
 
-<a href="https://github.com/manivelk036-boop/campuskart-multi-vendor-marketplace"><img src="assets/campuskart.svg" width="100%" alt="CampusKart — A marketplace MVP for students to browse campus products, manage a cart and place orders. Workflow illustration • backend availability unverified"/></a>
+<a href="https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/project-preview/campuskart"><img src="assets/campuskart.svg" width="100%" alt="CampusKart — Actual public login screen; backend availability unverified. Click for screenshot, then click screenshot to open live app."/></a>
 
-**[Source code](https://github.com/manivelk036-boop/campuskart-multi-vendor-marketplace)** · **[Live frontend](https://campuskart-multi-vendor-marketplace.vercel.app)** · <sub>Workflow illustration • backend availability unverified</sub>
+<sub>Actual public login screen; backend availability unverified. [View screenshot](https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/project-preview/campuskart) → tap screenshot to open the live app.</sub>
 
-<a href="https://github.com/manivelk036-boop/careerpilot-ai"><img src="assets/careerpilot.svg" width="100%" alt="CareerPilot AI — Career guidance, learning roadmaps and interview preparation in one student-focused prototype. Workflow illustration • simulated feedback"/></a>
+<a href="https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/project-preview/careerpilot"><img src="assets/careerpilot.svg" width="100%" alt="CareerPilot AI — Actual public demo dashboard; simulated feedback. Click for screenshot, then click screenshot to open live app."/></a>
 
-**[Source code](https://github.com/manivelk036-boop/careerpilot-ai)** · **[Live frontend](https://careerpilot-ai-inky.vercel.app)** · <sub>Workflow illustration • simulated feedback</sub>
+<sub>Actual public demo dashboard; simulated feedback. [View screenshot](https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/project-preview/careerpilot) → tap screenshot to open the live app.</sub>
 
-<a href="https://github.com/manivelk036-boop/Vetsense"><img src="assets/vetsense.svg" width="100%" alt="VetSense AI — Explore sensor-based livestock health monitoring and explainable risk indicators for farmers. Workflow illustration • prototype, not clinical validation"/></a>
+<a href="https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/project-preview/vetsense"><img src="assets/vetsense.svg" width="100%" alt="VetSense AI — Workflow illustration; prototype, no verified public live URL. Click to view project illustration."/></a>
 
-**[Source code](https://github.com/manivelk036-boop/Vetsense)** · <sub>Workflow illustration • prototype, not clinical validation</sub>
+<sub>Workflow illustration; prototype, no verified public live URL. [View preview](https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/project-preview/vetsense).</sub>
 
-<a href="https://github.com/manivelk036-boop/JJ-BOT"><img src="assets/jjcet.svg" width="100%" alt="JJCET Assistant — Find college information using a retrieval pipeline grounded in official college website content. Architecture illustration • source-grounded assistant"/></a>
+<a href="https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/project-preview/jjcet"><img src="assets/jjcet.svg" width="100%" alt="JJCET Assistant — Architecture illustration; no verified public live URL. Click to view project illustration."/></a>
 
-**[Source code](https://github.com/manivelk036-boop/JJ-BOT)** · <sub>Architecture illustration • source-grounded assistant</sub>
+<sub>Architecture illustration; no verified public live URL. [View preview](https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/project-preview/jjcet).</sub>
 
-<a href="https://github.com/manivelk036-boop/AWS__PROJECT"><img src="assets/agentcore.svg" width="100%" alt="AWS AgentCore — Customer support agent workflow with persistent memory, tools and policy-aware service integration. Architecture illustration • project implementation"/></a>
+<a href="https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/project-preview/agentcore"><img src="assets/agentcore.svg" width="100%" alt="AWS AgentCore — Architecture illustration; no verified public live URL. Click to view project illustration."/></a>
 
-**[Source code](https://github.com/manivelk036-boop/AWS__PROJECT)** · <sub>Architecture illustration • project implementation</sub>
+<sub>Architecture illustration; no verified public live URL. [View preview](https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/project-preview/agentcore).</sub>
 
-<a href="https://github.com/manivelk036-boop/CodeNova-Flashcard-App"><img src="assets/recall.svg" width="100%" alt="Recall — Practice Java concepts with active recall, interactive flashcards and lightweight progress tracking. Workflow illustration • flashcard learning app"/></a>
+<a href="https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/project-preview/recall"><img src="assets/recall.svg" width="100%" alt="Recall — Workflow illustration; no verified public live URL. Click to view project illustration."/></a>
 
-**[Source code](https://github.com/manivelk036-boop/CodeNova-Flashcard-App)** · <sub>Workflow illustration • flashcard learning app</sub>
+<sub>Workflow illustration; no verified public live URL. [View preview](https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/project-preview/recall).</sub>
 
 ## How I build
 
