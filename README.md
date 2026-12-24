@@ -8,9 +8,7 @@
 
 ## About me
 
-I’m a Computer Science and Engineering student at J.J. College of Engineering and Technology, graduating in 2028 (CGPA: 8.56/10). I enjoy building software that solves practical problems, especially backend systems, Java services, and reliable full-stack applications.
-
-I’m currently strengthening Java, Spring Boot, data structures, and cloud engineering. Open to backend and software development internships.
+<img src="assets/about-me.svg" width="100%" alt="I’m a Computer Science and Engineering student at J.J. College of Engineering and Technology, graduating in 2028 (CGPA: 8.56/10). I enjoy building software that solves practical problems, especially backend systems, Java services, and reliable full-stack applications. I’m currently strengthening Java, Spring Boot, data structures, and cloud engineering. Open to backend and software development internships."/>
 
 ## Selected work
 
