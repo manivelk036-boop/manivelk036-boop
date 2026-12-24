@@ -2,7 +2,9 @@
 
 <img src="assets/hero.svg" width="100%" alt="Manivelkumar S | Java backend and full-stack developer"/>
 
-**[Portfolio](https://portfolio-websitr-wine.vercel.app) · [LinkedIn](https://www.linkedin.com/in/manivelkumar-s-143a89324/) · [Email](mailto:manivelk036@gmail.com)**
+<a href="https://portfolio-websitr-wine.vercel.app"><img src="assets/contact-portfolio.svg" width="31%" alt="PORTFOLIO — Explore my work"/></a>
+<a href="https://www.linkedin.com/in/manivelkumar-s-143a89324/"><img src="assets/contact-linkedin.svg" width="31%" alt="LINKEDIN — Let's connect"/></a>
+<a href="mailto:manivelk036@gmail.com"><img src="assets/contact-email.svg" width="31%" alt="EMAIL — Get in touch"/></a>
 
 </div>
 
@@ -60,6 +62,14 @@
 
 <img src="assets/footer.svg" width="100%" alt="Let us build something useful"/>
 
-[LinkedIn](https://www.linkedin.com/in/manivelkumar-s-143a89324/) · [Email](mailto:manivelk036@gmail.com) · [GitHub](https://github.com/manivelk036-boop)
+<div align="center">
+
+<a href="https://portfolio-websitr-wine.vercel.app"><img src="assets/contact-portfolio.svg" width="31%" alt="PORTFOLIO — Explore my work"/></a>
+<a href="https://www.linkedin.com/in/manivelkumar-s-143a89324/"><img src="assets/contact-linkedin.svg" width="31%" alt="LINKEDIN — Let's connect"/></a>
+<a href="mailto:manivelk036@gmail.com"><img src="assets/contact-email.svg" width="31%" alt="EMAIL — Get in touch"/></a>
+
+[GitHub](https://github.com/manivelk036-boop)
+
+</div>
 
 <sub>Project screenshots are real captures where marked; diagrams are illustrative, not evidence of a live deployment. All artwork is self-contained SVG.</sub>
