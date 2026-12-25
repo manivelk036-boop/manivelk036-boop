@@ -1,20 +1,26 @@
+<a href="#profile-artwork"><img src="assets/hero.svg" width="100%" alt="Manivelkumar S — Java backend developer, full-stack and cloud." /></a>
+
 <div align="center">
 
-<a href="#profile-artwork"><img src="assets/hero.svg" width="100%" alt="Manivelkumar S | Java backend and full-stack developer"/></a>
 
-<a href="https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/"><img src="assets/contact-portfolio.svg" width="34%" alt="PORTFOLIO — Explore my work"/></a>
-<a href="https://portfolio-websitr-wine.vercel.app/resume.pdf"><img src="assets/contact-resume.svg" width="34%" alt="RESUME — View my resume PDF"/></a>
-<br/>
-<a href="https://www.linkedin.com/in/manivelkumar-s-143a89324/"><img src="assets/contact-linkedin.svg" width="34%" alt="LINKEDIN — Let's connect"/></a>
-<a href="mailto:manivelk036@gmail.com"><img src="assets/contact-email.svg" width="34%" alt="EMAIL — Get in touch"/></a>
+
+<a href="https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/"><img src="assets/contact-portfolio.svg" width="23%" alt="PORTFOLIO — Explore my work"/></a>
+<a href="https://portfolio-websitr-wine.vercel.app/resume.pdf"><img src="assets/contact-resume.svg" width="23%" alt="RESUME — View my resume PDF"/></a>
+
+<a href="https://www.linkedin.com/in/manivelkumar-s-143a89324/"><img src="assets/contact-linkedin.svg" width="23%" alt="LINKEDIN — Let's connect"/></a>
+<a href="mailto:manivelk036@gmail.com"><img src="assets/contact-email.svg" width="23%" alt="EMAIL — Get in touch"/></a>
 
 </div>
 
-## About me · Hello, I’m Mani.
+<a href="#profile-artwork"><img src="assets/title-about.svg" width="100%" alt="01 About — Hello, I’m Mani."/></a>
 
-<a href="#profile-artwork"><img src="assets/about-me.svg" width="100%" alt="I’m a Computer Science and Engineering student at J.J. College of Engineering and Technology, graduating in 2028 (CGPA: 8.56/10). I enjoy building software that solves practical problems, especially backend systems, Java services, and reliable full-stack applications. I’m currently strengthening Java, Spring Boot, data structures, and cloud engineering. Open to backend and software development internships."/></a>
+<a href="#profile-artwork"><img src="assets/about-me.svg" width="100%" alt="JJCET CSE student graduating 2028; CGPA 8.56; Java backend, Spring Boot and cloud; open to internships."/></a>
 
-## Selected work · Built with intent.
+<a href="#profile-artwork"><img src="assets/title-recognition.svg" width="100%" alt="02 Recognition — Milestones along the way."/></a>
+
+<a href="#profile-artwork"><img src="assets/milestones.svg" width="100%" alt="AI hackathon first prize; SYNTRONIX paper presentation first prize; technical quiz second prize; UI/UX special prize."/></a>
+
+<a href="#profile-artwork"><img src="assets/title-work.svg" width="100%" alt="03 Selected work — Built to solve real problems."/></a>
 
 <a href="https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/project-preview/last-bundle"><img src="assets/last-bundle.svg" width="100%" alt="Last Bundle — Actual demo workspace screenshot; frontend live, local AWS backend tested. Click for screenshot, then click screenshot to open live app."/></a>
 
@@ -44,36 +50,34 @@
 
 <sub>Workflow illustration; no verified public live URL. [View preview](https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/project-preview/recall).</sub>
 
-## How I build · From idea to impact.
+<a href="#profile-artwork"><img src="assets/title-toolkit.svg" width="100%" alt="04 Toolkit — Tools I reach for."/></a>
 
-<a href="#profile-artwork"><img src="assets/toolkit.svg" width="100%" alt="Animated React to REST API to Spring Boot to MySQL architecture; Java, Git, Python, AWS, Docker, JavaScript"/></a>
+<a href="#profile-artwork"><img src="assets/toolkit.svg" width="100%" alt="Verified project technologies: Java, Spring Boot, React, MySQL, AWS, Git and Docker."/></a>
 
-## Achievements
+<a href="#profile-artwork"><img src="assets/title-commits.svg" width="100%" alt="05 Commit log — A year of building."/></a>
 
-<a href="#profile-artwork"><img src="assets/milestones.svg" width="100%" alt="First prize AI hackathon, first prize paper presentation, second prize technical quiz, special UI/UX prize, B.E. CSE 2028"/></a>
+<a href="#profile-artwork"><img src="assets/contributions.svg" width="100%" alt="Actual public contribution heatmap, dated Dec 24 2026; decorative animated snake."/></a>
 
-## GitHub activity · A year of building.
+<p align="center"><a href="https://github.com/manivelk036-boop?tab=repositories">Explore repositories</a> · <a href="https://github.com/manivelk036-boop">Live contribution history</a></p>
 
-<a href="#profile-artwork"><img src="assets/activity.svg" width="100%" alt="Public GitHub activity snapshot"/></a>
+<a href="#profile-artwork"><img src="assets/title-certifications.svg" width="100%" alt="06 Learning — Credentials and hands-on learning."/></a>
 
-<a href="#profile-artwork"><img src="assets/contributions.svg" width="100%" alt="Animated contribution calendar with real GitHub public data"/></a>
+<a href="#profile-artwork"><img src="assets/certifications.svg" width="100%" alt="AWS Skill Builder course completions and Winter Hacks participation (2026)."/></a>
 
-<a href="https://github.com/manivelk036-boop?tab=repositories">Explore all repositories</a> · <a href="https://github.com/manivelk036-boop">View live contribution history</a>
-
-## Get in touch
-
-<a href="#profile-artwork"><img src="assets/footer.svg" width="100%" alt="Let us build something useful"/></a>
+<a href="#profile-artwork"><img src="assets/title-connect.svg" width="100%" alt="07 Connect — Let’s build something useful."/></a>
 
 <div align="center">
 
-<a href="https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/"><img src="assets/contact-portfolio.svg" width="34%" alt="PORTFOLIO — Explore my work"/></a>
-<a href="https://portfolio-websitr-wine.vercel.app/resume.pdf"><img src="assets/contact-resume.svg" width="34%" alt="RESUME — View my resume PDF"/></a>
-<br/>
-<a href="https://www.linkedin.com/in/manivelkumar-s-143a89324/"><img src="assets/contact-linkedin.svg" width="34%" alt="LINKEDIN — Let's connect"/></a>
-<a href="mailto:manivelk036@gmail.com"><img src="assets/contact-email.svg" width="34%" alt="EMAIL — Get in touch"/></a>
 
-[GitHub](https://github.com/manivelk036-boop)
+
+<a href="https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/"><img src="assets/contact-portfolio.svg" width="23%" alt="PORTFOLIO — Explore my work"/></a>
+<a href="https://portfolio-websitr-wine.vercel.app/resume.pdf"><img src="assets/contact-resume.svg" width="23%" alt="RESUME — View my resume PDF"/></a>
+
+<a href="https://www.linkedin.com/in/manivelkumar-s-143a89324/"><img src="assets/contact-linkedin.svg" width="23%" alt="LINKEDIN — Let's connect"/></a>
+<a href="mailto:manivelk036@gmail.com"><img src="assets/contact-email.svg" width="23%" alt="EMAIL — Get in touch"/></a>
 
 </div>
 
-<sub>Project screenshots are real captures where marked; diagrams are illustrative, not evidence of a live deployment. All artwork is self-contained SVG; statistics are dated snapshots.</sub>
+<a href="#profile-artwork"><img src="assets/footer.svg" width="100%" alt="Manivelkumar S — open to software engineering opportunities."/></a>
+
+<sub>Project captures are real where marked; illustrative previews are labelled. Contribution figures are dated snapshots.</sub>
