@@ -2,7 +2,7 @@
 
 <a href="#profile-artwork"><img src="assets/hero.svg" width="100%" alt="Manivelkumar S | Java backend and full-stack developer"/></a>
 
-<a href="https://portfolio-websitr-wine.vercel.app"><img src="assets/contact-portfolio.svg" width="34%" alt="PORTFOLIO — Explore my work"/></a>
+<a href="https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/"><img src="assets/contact-portfolio.svg" width="34%" alt="PORTFOLIO — Explore my work"/></a>
 <a href="https://portfolio-websitr-wine.vercel.app/resume.pdf"><img src="assets/contact-resume.svg" width="34%" alt="RESUME — View my resume PDF"/></a>
 <br/>
 <a href="https://www.linkedin.com/in/manivelkumar-s-143a89324/"><img src="assets/contact-linkedin.svg" width="34%" alt="LINKEDIN — Let's connect"/></a>
@@ -10,11 +10,11 @@
 
 </div>
 
-## About me
+## About me · Hello, I’m Mani.
 
 <a href="#profile-artwork"><img src="assets/about-me.svg" width="100%" alt="I’m a Computer Science and Engineering student at J.J. College of Engineering and Technology, graduating in 2028 (CGPA: 8.56/10). I enjoy building software that solves practical problems, especially backend systems, Java services, and reliable full-stack applications. I’m currently strengthening Java, Spring Boot, data structures, and cloud engineering. Open to backend and software development internships."/></a>
 
-## Selected work
+## Selected work · Built with intent.
 
 <a href="https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/project-preview/last-bundle"><img src="assets/last-bundle.svg" width="100%" alt="Last Bundle — Actual demo workspace screenshot; frontend live, local AWS backend tested. Click for screenshot, then click screenshot to open live app."/></a>
 
@@ -44,7 +44,7 @@
 
 <sub>Workflow illustration; no verified public live URL. [View preview](https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/project-preview/recall).</sub>
 
-## How I build
+## How I build · From idea to impact.
 
 <a href="#profile-artwork"><img src="assets/toolkit.svg" width="100%" alt="Animated React to REST API to Spring Boot to MySQL architecture; Java, Git, Python, AWS, Docker, JavaScript"/></a>
 
@@ -52,7 +52,7 @@
 
 <a href="#profile-artwork"><img src="assets/milestones.svg" width="100%" alt="First prize AI hackathon, first prize paper presentation, second prize technical quiz, special UI/UX prize, B.E. CSE 2028"/></a>
 
-## GitHub activity
+## GitHub activity · A year of building.
 
 <a href="#profile-artwork"><img src="assets/activity.svg" width="100%" alt="Public GitHub activity snapshot"/></a>
 
@@ -66,7 +66,7 @@
 
 <div align="center">
 
-<a href="https://portfolio-websitr-wine.vercel.app"><img src="assets/contact-portfolio.svg" width="34%" alt="PORTFOLIO — Explore my work"/></a>
+<a href="https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/"><img src="assets/contact-portfolio.svg" width="34%" alt="PORTFOLIO — Explore my work"/></a>
 <a href="https://portfolio-websitr-wine.vercel.app/resume.pdf"><img src="assets/contact-resume.svg" width="34%" alt="RESUME — View my resume PDF"/></a>
 <br/>
 <a href="https://www.linkedin.com/in/manivelkumar-s-143a89324/"><img src="assets/contact-linkedin.svg" width="34%" alt="LINKEDIN — Let's connect"/></a>
@@ -76,4 +76,4 @@
 
 </div>
 
-<sub>Project screenshots are real captures where marked; diagrams are illustrative, not evidence of a live deployment. All artwork is self-contained SVG.</sub>
+<sub>Project screenshots are real captures where marked; diagrams are illustrative, not evidence of a live deployment. All artwork is self-contained SVG; statistics are dated snapshots.</sub>

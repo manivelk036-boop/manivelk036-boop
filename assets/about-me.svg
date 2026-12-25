@@ -2,9 +2,9 @@
 <title id="t">About Manivelkumar S</title>
 <desc id="d">Computer Science and Engineering student at J.J. College of Engineering and Technology, graduating in 2028 with CGPA 8.56 out of 10. Building practical backend and full-stack applications; learning Java, Spring Boot, data structures and cloud engineering. Open to software and backend internships.</desc>
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#081326"/><stop offset="1" stop-color="#211843"/></linearGradient>
- <linearGradient id="a"><stop stop-color="#77F7EA"/><stop offset="1" stop-color="#A9A4FF"/></linearGradient>
- <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#536A9A" stroke-opacity=".18"/></pattern>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10070C"/><stop offset="1" stop-color="#451126"/></linearGradient>
+ <linearGradient id="a"><stop stop-color="#E5B5C7"/><stop offset="1" stop-color="#C77B9B"/></linearGradient>
+ <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#995575" stroke-opacity=".18"/></pattern>
 </defs>
 <style>
  .pulse{animation:pulse 2.4s ease-in-out infinite}
@@ -23,35 +23,35 @@
 </style>
 <rect width="1040" height="392" rx="24" fill="url(#bg)"/>
 <rect width="1040" height="392" rx="24" fill="url(#grid)"/>
-<rect x="24" y="24" width="992" height="344" rx="18" fill="none" stroke="#36526E"/>
+<rect x="24" y="24" width="992" height="344" rx="18" fill="none" stroke="#995575"/>
 <path d="M44 24H360" stroke="url(#a)" stroke-width="3" fill="none" stroke-linecap="round" class="trace"/>
-<text x="48" y="65" font-size="15" font-weight="700" letter-spacing="2" fill="#80F8DF">01 / WHO I AM</text>
-<text x="48" y="108" font-size="34" font-weight="800" fill="#F6FBFF">Developer in the making.</text>
-<text x="48" y="145" font-size="19" fill="#C5D4E9">CSE student at J.J. College of</text>
-<text x="48" y="171" font-size="19" fill="#C5D4E9">Engineering and Technology, Trichy.</text>
-<text x="48" y="211" font-size="18" fill="#BFD0E6">Building practical, reliable software.</text>
-<text x="48" y="237" font-size="18" fill="#BFD0E6">Learning Java, Spring Boot, DSA and cloud.</text>
-<rect x="48" y="266" width="245" height="47" rx="12" fill="#15374B" stroke="#407F87"/>
-<text x="65" y="286" font-size="11" font-weight="700" letter-spacing="1" fill="#99C8C8">GRADUATION</text>
-<text x="279" y="295" text-anchor="end" font-size="24" font-weight="800" fill="#91F8E9">2028</text>
-<rect x="307" y="266" width="245" height="47" rx="12" fill="#25234E" stroke="#58598D"/>
-<text x="324" y="286" font-size="11" font-weight="700" letter-spacing="1" fill="#B6BBE8">CGPA</text>
-<text x="537" y="295" text-anchor="end" font-size="24" font-weight="800" fill="#CCC7FF">8.56 / 10</text>
-<circle cx="55" cy="340" r="5" fill="#77F7EA" class="pulse"/>
-<text x="69" y="346" font-size="15" font-weight="700" fill="#8DF6DF">OPEN TO BACKEND &amp; SOFTWARE INTERNSHIPS</text>
+<text x="48" y="65" font-size="15" font-weight="700" letter-spacing="2" fill="#E5B5C7">01 / WHO I AM</text>
+<text x="48" y="108" font-size="36" font-family="Georgia,Times New Roman,serif" font-weight="800" fill="#F8F0F3">Hello, I’m Mani.</text>
+<text x="48" y="145" font-size="19" fill="#E8D4DE">CSE student at J.J. College of</text>
+<text x="48" y="171" font-size="19" fill="#E8D4DE">Engineering and Technology, Trichy.</text>
+<text x="48" y="211" font-size="18" fill="#E8D4DE">Building practical, reliable software.</text>
+<text x="48" y="237" font-size="18" fill="#E8D4DE">Learning Java, Spring Boot, DSA and cloud.</text>
+<rect x="48" y="266" width="245" height="47" rx="12" fill="#451126" stroke="#995575"/>
+<text x="65" y="286" font-size="11" font-weight="700" letter-spacing="1" fill="#E8D4DE">GRADUATION</text>
+<text x="279" y="295" text-anchor="end" font-size="24" font-weight="800" fill="#E5B5C7">2028</text>
+<rect x="307" y="266" width="245" height="47" rx="12" fill="#701A3D" stroke="#995575"/>
+<text x="324" y="286" font-size="11" font-weight="700" letter-spacing="1" fill="#E8D4DE">CGPA</text>
+<text x="537" y="295" text-anchor="end" font-size="24" font-weight="800" fill="#F8F0F3">8.56 / 10</text>
+<circle cx="55" cy="340" r="5" fill="#E5B5C7" class="pulse"/>
+<text x="69" y="346" font-size="15" font-weight="700" fill="#E5B5C7">OPEN TO BACKEND &amp; SOFTWARE INTERNSHIPS</text>
 <g>
-<rect x="579" y="54" width="405" height="279" rx="16" fill="#091525" stroke="#4A6685" stroke-width="1.5"/>
-<path d="M579 93H984" stroke="#314763"/>
-<circle cx="601" cy="74" r="4.5" fill="#FC858F"/><circle cx="617" cy="74" r="4.5" fill="#FFD38C"/><circle cx="633" cy="74" r="4.5" fill="#77F7EA"/>
-<text x="967" y="79" fill="#A7B5CE" text-anchor="end" font-size="13" font-family="monospace">developer.java</text>
+<rect x="579" y="54" width="405" height="279" rx="16" fill="#2C121F" stroke="#995575" stroke-width="1.5"/>
+<path d="M579 93H984" stroke="#995575"/>
+<circle cx="601" cy="74" r="4.5" fill="#E5B5C7"/><circle cx="617" cy="74" r="4.5" fill="#E5B5C7"/><circle cx="633" cy="74" r="4.5" fill="#E5B5C7"/>
+<text x="967" y="79" fill="#E8D4DE" text-anchor="end" font-size="13" font-family="monospace">developer.java</text>
 <g font-family="monospace" font-size="17">
-<text x="600" y="127" fill="#A1B0D1" class="line1"><tspan fill="#7DF9E7">class</tspan> Mani {</text>
-<text x="616" y="159" fill="#E3E8FA" class="line2">focus = <tspan fill="#A9A4FF">"Backend"</tspan>;</text>
-<text x="616" y="191" fill="#E3E8FA" class="line3">stack = <tspan fill="#A9A4FF">"Java + Spring"</tspan>;</text>
-<text x="616" y="223" fill="#E3E8FA" class="line4">learning = <tspan fill="#A9A4FF">"Always"</tspan>;</text>
-<text x="616" y="255" fill="#E3E8FA" class="line5">goal = <tspan fill="#A9A4FF">"Real impact"</tspan>;</text>
-<text x="600" y="287" fill="#7DF9E7">}</text><rect x="621" y="271" width="10" height="20" rx="2" fill="#7DF9E7" class="cursor"/>
+<text x="600" y="127" fill="#E8D4DE" class="line1"><tspan fill="#E5B5C7">class</tspan> Mani {</text>
+<text x="616" y="159" fill="#F8F0F3" class="line2">focus = <tspan fill="#C77B9B">"Backend"</tspan>;</text>
+<text x="616" y="191" fill="#F8F0F3" class="line3">stack = <tspan fill="#C77B9B">"Java + Spring"</tspan>;</text>
+<text x="616" y="223" fill="#F8F0F3" class="line4">learning = <tspan fill="#C77B9B">"Always"</tspan>;</text>
+<text x="616" y="255" fill="#F8F0F3" class="line5">goal = <tspan fill="#C77B9B">"Real impact"</tspan>;</text>
+<text x="600" y="287" fill="#E5B5C7">}</text><rect x="621" y="271" width="10" height="20" rx="2" fill="#E5B5C7" class="cursor"/>
 </g>
-<rect x="598" y="309" width="365" height="8" rx="4" fill="#182A41"/><path d="M606 313H955" stroke="url(#a)" stroke-width="3" stroke-linecap="round" class="trace"/>
+<rect x="598" y="309" width="365" height="8" rx="4" fill="#451126"/><path d="M606 313H955" stroke="url(#a)" stroke-width="3" stroke-linecap="round" class="trace"/>
 </g>
 </svg>
