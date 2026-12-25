@@ -1,63 +1,63 @@
-<a href="#profile-artwork"><img src="assets/hero.svg" width="100%" alt="Manivelkumar S — Java backend developer, full-stack and cloud." /></a>
+<a href="#profile-artwork"><img src="https://raw.githubusercontent.com/manivelk036-boop/manivelk036-boop/38edd85dd4cf930da67bd0111ec41fdd1040e070/assets/hero.svg" width="100%" alt="Manivelkumar S — Java backend developer, full-stack and cloud." /></a>
 
-<p align="center"><a href="https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/"><img src="assets/contact-portfolio.svg" width="35%" alt="PORTFOLIO — Explore my work"/></a><a href="https://portfolio-websitr-wine.vercel.app/resume.pdf"><img src="assets/contact-resume.svg" width="35%" alt="RESUME — View my resume PDF"/></a><br/><a href="https://www.linkedin.com/in/manivelkumar-s-143a89324/"><img src="assets/contact-linkedin.svg" width="35%" alt="LINKEDIN — Let's connect"/></a><a href="mailto:manivelk036@gmail.com"><img src="assets/contact-email.svg" width="35%" alt="EMAIL — Get in touch"/></a></p>
+<p align="center"><a href="https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/"><img src="https://raw.githubusercontent.com/manivelk036-boop/manivelk036-boop/38edd85dd4cf930da67bd0111ec41fdd1040e070/assets/contact-portfolio.svg" width="35%" alt="PORTFOLIO — Explore my work"/></a><a href="https://portfolio-websitr-wine.vercel.app/resume.pdf"><img src="https://raw.githubusercontent.com/manivelk036-boop/manivelk036-boop/38edd85dd4cf930da67bd0111ec41fdd1040e070/assets/contact-resume.svg" width="35%" alt="RESUME — View my resume PDF"/></a><br/><a href="https://www.linkedin.com/in/manivelkumar-s-143a89324/"><img src="https://raw.githubusercontent.com/manivelk036-boop/manivelk036-boop/38edd85dd4cf930da67bd0111ec41fdd1040e070/assets/contact-linkedin.svg" width="35%" alt="LINKEDIN — Let's connect"/></a><a href="mailto:manivelk036@gmail.com"><img src="https://raw.githubusercontent.com/manivelk036-boop/manivelk036-boop/38edd85dd4cf930da67bd0111ec41fdd1040e070/assets/contact-email.svg" width="35%" alt="EMAIL — Get in touch"/></a></p>
 
-<a href="#profile-artwork"><img src="assets/title-about.svg" width="100%" alt="01 About — Hello, I’m Mani."/></a>
+<a href="#profile-artwork"><img src="https://raw.githubusercontent.com/manivelk036-boop/manivelk036-boop/38edd85dd4cf930da67bd0111ec41fdd1040e070/assets/title-about.svg" width="100%" alt="01 About — Hello, I’m Mani."/></a>
 
-<a href="#profile-artwork"><img src="assets/about-me.svg" width="100%" alt="JJCET CSE student graduating 2028; CGPA 8.56; Java backend, Spring Boot and cloud; open to internships."/></a>
+<a href="#profile-artwork"><img src="https://raw.githubusercontent.com/manivelk036-boop/manivelk036-boop/38edd85dd4cf930da67bd0111ec41fdd1040e070/assets/about-me.svg" width="100%" alt="JJCET CSE student graduating 2028; CGPA 8.56; Java backend, Spring Boot and cloud; open to internships."/></a>
 
-<a href="#profile-artwork"><img src="assets/title-recognition.svg" width="100%" alt="02 Recognition — Milestones along the way."/></a>
+<a href="#profile-artwork"><img src="https://raw.githubusercontent.com/manivelk036-boop/manivelk036-boop/38edd85dd4cf930da67bd0111ec41fdd1040e070/assets/title-recognition.svg" width="100%" alt="02 Recognition — Milestones along the way."/></a>
 
-<a href="#profile-artwork"><img src="assets/milestones.svg" width="100%" alt="AI hackathon first prize; SYNTRONIX paper presentation first prize; technical quiz second prize; UI/UX special prize."/></a>
+<a href="#profile-artwork"><img src="https://raw.githubusercontent.com/manivelk036-boop/manivelk036-boop/38edd85dd4cf930da67bd0111ec41fdd1040e070/assets/milestones.svg" width="100%" alt="AI hackathon first prize; SYNTRONIX paper presentation first prize; technical quiz second prize; UI/UX special prize."/></a>
 
-<a href="#profile-artwork"><img src="assets/title-work.svg" width="100%" alt="03 Selected work — Built to solve real problems."/></a>
+<a href="#profile-artwork"><img src="https://raw.githubusercontent.com/manivelk036-boop/manivelk036-boop/38edd85dd4cf930da67bd0111ec41fdd1040e070/assets/title-work.svg" width="100%" alt="03 Selected work — Built to solve real problems."/></a>
 
-<a href="https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/project-preview/last-bundle"><img src="assets/last-bundle.svg" width="100%" alt="Last Bundle — Actual demo workspace screenshot; frontend live, local AWS backend tested. Click for screenshot, then click screenshot to open live app."/></a>
+<a href="https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/project-preview/last-bundle"><img src="https://raw.githubusercontent.com/manivelk036-boop/manivelk036-boop/38edd85dd4cf930da67bd0111ec41fdd1040e070/assets/last-bundle.svg" width="100%" alt="Last Bundle — Actual demo workspace screenshot; frontend live, local AWS backend tested. Click for screenshot, then click screenshot to open live app."/></a>
 
 <sub>Actual demo workspace screenshot; frontend live, local AWS backend tested. [View screenshot](https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/project-preview/last-bundle) → tap screenshot to open the live app.</sub>
 
-<a href="https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/project-preview/campuskart"><img src="assets/campuskart.svg" width="100%" alt="CampusKart — Actual public login screen; backend availability unverified. Click for screenshot, then click screenshot to open live app."/></a>
+<a href="https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/project-preview/campuskart"><img src="https://raw.githubusercontent.com/manivelk036-boop/manivelk036-boop/38edd85dd4cf930da67bd0111ec41fdd1040e070/assets/campuskart.svg" width="100%" alt="CampusKart — Actual public login screen; backend availability unverified. Click for screenshot, then click screenshot to open live app."/></a>
 
 <sub>Actual public login screen; backend availability unverified. [View screenshot](https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/project-preview/campuskart) → tap screenshot to open the live app.</sub>
 
-<a href="https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/project-preview/careerpilot"><img src="assets/careerpilot.svg" width="100%" alt="CareerPilot AI — Actual public demo dashboard; simulated feedback. Click for screenshot, then click screenshot to open live app."/></a>
+<a href="https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/project-preview/careerpilot"><img src="https://raw.githubusercontent.com/manivelk036-boop/manivelk036-boop/38edd85dd4cf930da67bd0111ec41fdd1040e070/assets/careerpilot.svg" width="100%" alt="CareerPilot AI — Actual public demo dashboard; simulated feedback. Click for screenshot, then click screenshot to open live app."/></a>
 
 <sub>Actual public demo dashboard; simulated feedback. [View screenshot](https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/project-preview/careerpilot) → tap screenshot to open the live app.</sub>
 
-<a href="https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/project-preview/vetsense"><img src="assets/vetsense.svg" width="100%" alt="VetSense AI — Workflow illustration; prototype, no verified public live URL. Click to view project illustration."/></a>
+<a href="https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/project-preview/vetsense"><img src="https://raw.githubusercontent.com/manivelk036-boop/manivelk036-boop/38edd85dd4cf930da67bd0111ec41fdd1040e070/assets/vetsense.svg" width="100%" alt="VetSense AI — Workflow illustration; prototype, no verified public live URL. Click to view project illustration."/></a>
 
 <sub>Workflow illustration; prototype, no verified public live URL. [View preview](https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/project-preview/vetsense).</sub>
 
-<a href="https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/project-preview/jjcet"><img src="assets/jjcet.svg" width="100%" alt="JJCET Assistant — Architecture illustration; no verified public live URL. Click to view project illustration."/></a>
+<a href="https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/project-preview/jjcet"><img src="https://raw.githubusercontent.com/manivelk036-boop/manivelk036-boop/38edd85dd4cf930da67bd0111ec41fdd1040e070/assets/jjcet.svg" width="100%" alt="JJCET Assistant — Architecture illustration; no verified public live URL. Click to view project illustration."/></a>
 
 <sub>Architecture illustration; no verified public live URL. [View preview](https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/project-preview/jjcet).</sub>
 
-<a href="https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/project-preview/agentcore"><img src="assets/agentcore.svg" width="100%" alt="AWS AgentCore — Architecture illustration; no verified public live URL. Click to view project illustration."/></a>
+<a href="https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/project-preview/agentcore"><img src="https://raw.githubusercontent.com/manivelk036-boop/manivelk036-boop/38edd85dd4cf930da67bd0111ec41fdd1040e070/assets/agentcore.svg" width="100%" alt="AWS AgentCore — Architecture illustration; no verified public live URL. Click to view project illustration."/></a>
 
 <sub>Architecture illustration; no verified public live URL. [View preview](https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/project-preview/agentcore).</sub>
 
-<a href="https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/project-preview/recall"><img src="assets/recall.svg" width="100%" alt="Recall — Workflow illustration; no verified public live URL. Click to view project illustration."/></a>
+<a href="https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/project-preview/recall"><img src="https://raw.githubusercontent.com/manivelk036-boop/manivelk036-boop/38edd85dd4cf930da67bd0111ec41fdd1040e070/assets/recall.svg" width="100%" alt="Recall — Workflow illustration; no verified public live URL. Click to view project illustration."/></a>
 
 <sub>Workflow illustration; no verified public live URL. [View preview](https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/project-preview/recall).</sub>
 
-<a href="#profile-artwork"><img src="assets/title-toolkit.svg" width="100%" alt="04 Toolkit — Tools I reach for."/></a>
+<a href="#profile-artwork"><img src="https://raw.githubusercontent.com/manivelk036-boop/manivelk036-boop/38edd85dd4cf930da67bd0111ec41fdd1040e070/assets/title-toolkit.svg" width="100%" alt="04 Toolkit — Tools I reach for."/></a>
 
-<a href="#profile-artwork"><img src="assets/toolkit.svg" width="100%" alt="Verified project technologies: Java, Spring Boot, React, MySQL, AWS, Git and Docker."/></a>
+<a href="#profile-artwork"><img src="https://raw.githubusercontent.com/manivelk036-boop/manivelk036-boop/38edd85dd4cf930da67bd0111ec41fdd1040e070/assets/toolkit.svg" width="100%" alt="Verified project technologies: Java, Spring Boot, React, MySQL, AWS, Git and Docker."/></a>
 
-<a href="#profile-artwork"><img src="assets/title-commits.svg" width="100%" alt="05 Commit log — A year of building."/></a>
+<a href="#profile-artwork"><img src="https://raw.githubusercontent.com/manivelk036-boop/manivelk036-boop/38edd85dd4cf930da67bd0111ec41fdd1040e070/assets/title-commits.svg" width="100%" alt="05 Commit log — A year of building."/></a>
 
-<a href="#profile-artwork"><img src="assets/contributions.svg" width="100%" alt="Actual public contribution heatmap, dated Dec 24 2026; decorative animated snake."/></a>
+<a href="#profile-artwork"><img src="https://raw.githubusercontent.com/manivelk036-boop/manivelk036-boop/38edd85dd4cf930da67bd0111ec41fdd1040e070/assets/contributions.svg" width="100%" alt="Actual public contribution heatmap, dated Dec 24 2026; decorative animated snake."/></a>
 
 <p align="center"><a href="https://github.com/manivelk036-boop?tab=repositories">Explore repositories</a> · <a href="https://github.com/manivelk036-boop">Live contribution history</a></p>
 
-<a href="#profile-artwork"><img src="assets/title-certifications.svg" width="100%" alt="06 Learning — Credentials and hands-on learning."/></a>
+<a href="#profile-artwork"><img src="https://raw.githubusercontent.com/manivelk036-boop/manivelk036-boop/38edd85dd4cf930da67bd0111ec41fdd1040e070/assets/title-certifications.svg" width="100%" alt="06 Learning — Credentials and hands-on learning."/></a>
 
-<a href="#profile-artwork"><img src="assets/certifications.svg" width="100%" alt="AWS Skill Builder course completions and Winter Hacks participation (2026)."/></a>
+<a href="#profile-artwork"><img src="https://raw.githubusercontent.com/manivelk036-boop/manivelk036-boop/38edd85dd4cf930da67bd0111ec41fdd1040e070/assets/certifications.svg" width="100%" alt="AWS Skill Builder course completions and Winter Hacks participation (2026)."/></a>
 
-<a href="#profile-artwork"><img src="assets/title-connect.svg" width="100%" alt="07 Connect — Let’s build something useful."/></a>
+<a href="#profile-artwork"><img src="https://raw.githubusercontent.com/manivelk036-boop/manivelk036-boop/38edd85dd4cf930da67bd0111ec41fdd1040e070/assets/title-connect.svg" width="100%" alt="07 Connect — Let’s build something useful."/></a>
 
-<p align="center"><a href="https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/"><img src="assets/contact-portfolio.svg" width="35%" alt="PORTFOLIO — Explore my work"/></a><a href="https://portfolio-websitr-wine.vercel.app/resume.pdf"><img src="assets/contact-resume.svg" width="35%" alt="RESUME — View my resume PDF"/></a><br/><a href="https://www.linkedin.com/in/manivelkumar-s-143a89324/"><img src="assets/contact-linkedin.svg" width="35%" alt="LINKEDIN — Let's connect"/></a><a href="mailto:manivelk036@gmail.com"><img src="assets/contact-email.svg" width="35%" alt="EMAIL — Get in touch"/></a></p>
+<p align="center"><a href="https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/"><img src="https://raw.githubusercontent.com/manivelk036-boop/manivelk036-boop/38edd85dd4cf930da67bd0111ec41fdd1040e070/assets/contact-portfolio.svg" width="35%" alt="PORTFOLIO — Explore my work"/></a><a href="https://portfolio-websitr-wine.vercel.app/resume.pdf"><img src="https://raw.githubusercontent.com/manivelk036-boop/manivelk036-boop/38edd85dd4cf930da67bd0111ec41fdd1040e070/assets/contact-resume.svg" width="35%" alt="RESUME — View my resume PDF"/></a><br/><a href="https://www.linkedin.com/in/manivelkumar-s-143a89324/"><img src="https://raw.githubusercontent.com/manivelk036-boop/manivelk036-boop/38edd85dd4cf930da67bd0111ec41fdd1040e070/assets/contact-linkedin.svg" width="35%" alt="LINKEDIN — Let's connect"/></a><a href="mailto:manivelk036@gmail.com"><img src="https://raw.githubusercontent.com/manivelk036-boop/manivelk036-boop/38edd85dd4cf930da67bd0111ec41fdd1040e070/assets/contact-email.svg" width="35%" alt="EMAIL — Get in touch"/></a></p>
 
-<a href="#profile-artwork"><img src="assets/footer.svg" width="100%" alt="Manivelkumar S — open to software engineering opportunities."/></a>
+<a href="#profile-artwork"><img src="https://raw.githubusercontent.com/manivelk036-boop/manivelk036-boop/38edd85dd4cf930da67bd0111ec41fdd1040e070/assets/footer.svg" width="100%" alt="Manivelkumar S — open to software engineering opportunities."/></a>
 
 <sub>Project captures are real where marked; illustrative previews are labelled. Contribution figures are dated snapshots.</sub>
