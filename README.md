@@ -1,16 +1,6 @@
 <a href="#profile-artwork"><img src="assets/hero.svg" width="100%" alt="Manivelkumar S — Java backend developer, full-stack and cloud." /></a>
 
-<div align="center">
-
-
-
-<a href="https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/"><img src="assets/contact-portfolio.svg" width="23%" alt="PORTFOLIO — Explore my work"/></a>
-<a href="https://portfolio-websitr-wine.vercel.app/resume.pdf"><img src="assets/contact-resume.svg" width="23%" alt="RESUME — View my resume PDF"/></a>
-
-<a href="https://www.linkedin.com/in/manivelkumar-s-143a89324/"><img src="assets/contact-linkedin.svg" width="23%" alt="LINKEDIN — Let's connect"/></a>
-<a href="mailto:manivelk036@gmail.com"><img src="assets/contact-email.svg" width="23%" alt="EMAIL — Get in touch"/></a>
-
-</div>
+<p align="center"><a href="https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/"><img src="assets/contact-portfolio.svg" width="23%" alt="PORTFOLIO — Explore my work"/></a><a href="https://portfolio-websitr-wine.vercel.app/resume.pdf"><img src="assets/contact-resume.svg" width="23%" alt="RESUME — View my resume PDF"/></a><a href="https://www.linkedin.com/in/manivelkumar-s-143a89324/"><img src="assets/contact-linkedin.svg" width="23%" alt="LINKEDIN — Let's connect"/></a><a href="mailto:manivelk036@gmail.com"><img src="assets/contact-email.svg" width="23%" alt="EMAIL — Get in touch"/></a></p>
 
 <a href="#profile-artwork"><img src="assets/title-about.svg" width="100%" alt="01 About — Hello, I’m Mani."/></a>
 
@@ -66,17 +56,7 @@
 
 <a href="#profile-artwork"><img src="assets/title-connect.svg" width="100%" alt="07 Connect — Let’s build something useful."/></a>
 
-<div align="center">
-
-
-
-<a href="https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/"><img src="assets/contact-portfolio.svg" width="23%" alt="PORTFOLIO — Explore my work"/></a>
-<a href="https://portfolio-websitr-wine.vercel.app/resume.pdf"><img src="assets/contact-resume.svg" width="23%" alt="RESUME — View my resume PDF"/></a>
-
-<a href="https://www.linkedin.com/in/manivelkumar-s-143a89324/"><img src="assets/contact-linkedin.svg" width="23%" alt="LINKEDIN — Let's connect"/></a>
-<a href="mailto:manivelk036@gmail.com"><img src="assets/contact-email.svg" width="23%" alt="EMAIL — Get in touch"/></a>
-
-</div>
+<p align="center"><a href="https://manivelkumar-s-portfolio.publiclens32.chatgpt.site/"><img src="assets/contact-portfolio.svg" width="23%" alt="PORTFOLIO — Explore my work"/></a><a href="https://portfolio-websitr-wine.vercel.app/resume.pdf"><img src="assets/contact-resume.svg" width="23%" alt="RESUME — View my resume PDF"/></a><a href="https://www.linkedin.com/in/manivelkumar-s-143a89324/"><img src="assets/contact-linkedin.svg" width="23%" alt="LINKEDIN — Let's connect"/></a><a href="mailto:manivelk036@gmail.com"><img src="assets/contact-email.svg" width="23%" alt="EMAIL — Get in touch"/></a></p>
 
 <a href="#profile-artwork"><img src="assets/footer.svg" width="100%" alt="Manivelkumar S — open to software engineering opportunities."/></a>
 
